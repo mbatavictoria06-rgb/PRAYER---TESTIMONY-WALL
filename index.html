@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prayer & Testimony Wall</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>Prayer & Testimony Wall</h1>
+      <p class="subtitle">Share your prayer requests and testimonies with the community</p>
+    </header>
+
+    <!-- Submission Form -->
+    <section class="form-section">
+      <form id="entryForm">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="type">Type</label>
+          <select id="type" required>
+            <option value="" disabled selected>Select type</option>
+            <option value="Prayer Request">Prayer Request</option>
+            <option value="Testimony">Testimony</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Write your prayer request or testimony here..." required></textarea>
+        </div>
+        <button type="submit" id="submitBtn">Submit</button>
+      </form>
+    </section>
+
+    <!-- Entries Section -->
+    <section class="entries-section">
+      <h2>Entries</h2>
+      <div id="entriesContainer">
+        <p class="empty-message">No entries yet. Be the first to share!</p>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
